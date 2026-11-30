@@ -95,12 +95,6 @@ const fish = [
 ];
 
 
-
-//forEach loop, der går igennem alle fiskene i fish-arrayet og logger deres navn og art til konsollen
-fish.forEach(function(fishObj) {
-    console.log(`${fishObj.id} (${fishObj.name})`);
-});
-
 //getters for DOM elementer
 const getTooltip = document.getElementById("tooltip");
 const getScene = document.getElementById("scene");
@@ -164,12 +158,7 @@ fish.forEach(function(fish) {
 const guldfiskLink = document.getElementById("guldfisk-link");
 const sandslot = document.getElementById("sandslot");
 
-console.log("Guldfisk-link:", guldfiskLink);
-console.log("Sandslot:", sandslot);
-
 function skiftSlot(event) {
-    console.log("Hover virker!", event.type);
-
     if (event.type === "mouseenter") {
         sandslot.src = "img/sandslot.svg";
         sandslot.classList.add("aktiv");
@@ -182,7 +171,7 @@ function skiftSlot(event) {
 guldfiskLink.addEventListener("mouseenter", skiftSlot);
 guldfiskLink.addEventListener("mouseleave", skiftSlot);
 
-//Sø anemone
+//Søanemone
 const anemoneLink = document.getElementById("sea-anemone-link");
 const anemone = document.getElementById("sea_anemone");
 
