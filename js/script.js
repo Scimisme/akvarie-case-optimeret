@@ -1,6 +1,6 @@
 "use strict";
 
-const link = document.getElementById("skattekisteLink");
+const link = document.getElementById("skattekiste-link");
 const kiste = document.getElementById("skattekiste");
 
 function skiftKiste(event) {
@@ -161,7 +161,7 @@ fish.forEach(function(fish) {
 
 //GULDFISK
 
-const guldfiskLink = document.getElementById("guldfiskLink");
+const guldfiskLink = document.getElementById("guldfisk-link");
 const sandslot = document.getElementById("sandslot");
 
 console.log("Guldfisk-link:", guldfiskLink);
@@ -203,7 +203,7 @@ anemoneLink.addEventListener("mouseleave", skiftAnemone);
 
 //piratskib//
 
-const piratskibLink = document.getElementById("piratskibLink");
+const piratskibLink = document.getElementById("piratskib-link");
 const piratskib = document.getElementById("piratskib");
 
 function skiftSkib(event) {
