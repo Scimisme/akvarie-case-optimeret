@@ -78,7 +78,7 @@ kiste.addEventListener("mouseenter", svoemHenTilKiste);
 kiste.addEventListener("mouseleave", svoemHenTilKiste);
 
 // ---------- Infoboks ved klik på en fisk ----------
-const infoBoks = document.getElementById("info-kirurgfisk");
+const infoBoks = document.getElementById("info-gulkirurgfisk");
 const lukKnap = document.getElementById("luk-info");
 const alleFisk = document.querySelectorAll(".gulfisk");
 
