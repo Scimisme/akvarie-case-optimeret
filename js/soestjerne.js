@@ -12,7 +12,7 @@ muslingForInfo.addEventListener("click", () => {
   clearTimeout(infoHideTimer);
   muslingInfo.hidden = true;   
   
-  infoShowtimer = setTimeout( () => {
+  infoShowTimer = setTimeout( () => {
     muslingInfo.hidden = false; 
 
     infoHideTimer = setTimeout( () => {
