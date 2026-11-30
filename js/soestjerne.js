@@ -7,7 +7,7 @@ const muslingInfo = document.getElementById('info-ved-musling');
 let infoShowTimer;
 let infoHideTimer; 
 
-blueFishForInfo.blueFishForInfo.addEventListener("click", () => {
+muslingForInfo.addEventListener("click", () => {
   clearTimeout(infoShowTimer);
   clearTimeout(infoHideTimer);
   muslingInfo.hidden = true;   
