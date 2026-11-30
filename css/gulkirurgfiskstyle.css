@@ -101,7 +101,7 @@ html, body {
 }
 
 /* Infoboksen er skjult til at starte med */
-#info-kirurgfisk {
+#info-gulkirurgfisk {
   opacity: 0;
   visibility: hidden;
   transform: scale(0.9);
