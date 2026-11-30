@@ -25,20 +25,6 @@ const fish = [
     }
 ];
 
-const tooltip = document.getElementById("tooltip");
-let tooltipTimer;
-
-fish.forEach(function(fish) {
-
-    // Eksempel: hent fiskens <img> ved hjælp af id'et fra dataen
-    const getFishElem = document.getElementById(fish.id);
-
-    // Eksempel: når musen kommer ind over bilen, vises bilens informationer.
-    // Nyt i dag: "mouseenter" er en ny event - ligesom "click", bare når musen kommer ind over elementet.
-    getFishElem.addEventListener("mouseenter", function() {
-            showTooltip(fish);
-    });
-
     //Starter animation af blå fisk ved klik
     const blueFishImage = document.getElementById("Palettkirurg");
     let blueFishTimer;
