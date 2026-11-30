@@ -25,6 +25,7 @@ const fish = [
     }
 ];
 
+fish.forEach(function(fish) {
     //Starter animation af blå fisk ved klik
     const blueFishImage = document.getElementById("Palettkirurg");
     let blueFishTimer;
