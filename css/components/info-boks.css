@@ -1,0 +1,10 @@
+.info-boks {
+    width: min(320px, 90%);
+    padding: 20px;
+    background: white;
+    border-radius: 20px;
+    z-index: 20;
+    font-family: "Barlow", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+}
