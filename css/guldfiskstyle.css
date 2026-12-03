@@ -1,11 +1,3 @@
-/*HELE SKÆRMEN*/
-main {
-   width: 100vh;
-   height: 100dvh;
-   overflow: hidden;
-   position: relative;
-}
-
 #guld-baggrund {
     display: block;
     width: 100%;
