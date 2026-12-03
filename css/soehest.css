@@ -8,24 +8,6 @@
     object-position: center bottom;
 }
 
-/*INTRODUKTION TIL BØRN*/
-.intro-tekst {
-    position: absolute;
-    top: 4%;
-    left:50%;
-    transform: translateX(-50%); /*CENTRERER BOKSEN VANDRET*/
-
-    background-color: azure;
-    padding: 10px 20px;
-    border-radius: 20px;
-
-    text-align: center;
-    font-family: "Barlow", sans-serif;
-    font-weight: 400;
-    font-style: normal;
-    z-index: 10; /*PLACERER BOKSEN FORAN BAGGRUNDEN*/
-}
-
 /*SPØRGSMÅLSTEGN OG KNAPPER*/
 /*FÆLLES STYLING TIL DE 3 KLIKBARE OMRRÅDER*/
 #reje-knap,
