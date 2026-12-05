@@ -4,7 +4,7 @@
 // Hent elementerne fra HTML
 const solKnap = document.getElementById("solKnap");
 const maaneKnap = document.getElementById("maaneKnap");
-const billede = document.getElementById("guld-baggrund");
+const billede = document.getElementById("baggrund");
 const natKnap = document.getElementById("nat-info-knap");
 const natInfo = document.getElementById("nat-info-boks");
 const lukNatInfo = document.getElementById("luk-nat-info-boks");

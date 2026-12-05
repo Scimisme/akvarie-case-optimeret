@@ -1,12 +1,3 @@
-#kirurgfisk-baggrund {
-    display: block;
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-    position: absolute;
-    object-position: center bottom;
-}
-
 /*FÆLLES DESIGN TIL ALLE FAKTABOKSE*/
 #gulkirurgfisk-info-boks {
     position: absolute;

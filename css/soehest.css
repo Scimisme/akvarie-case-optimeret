@@ -1,13 +1,3 @@
-/*BAGGRUNDSBILLEDET FYLDER HELE SKÆRMEN*/
-.baggrund {
-    display: block;
-    width: 100%;
-    height: 100%;
-    object-fit: cover; /*FYLDER OMRÅDET UDEN AT FORVRÆNGE BILLEDET*/
-    position: absolute;
-    object-position: center bottom;
-}
-
 /*SPØRGSMÅLSTEGN OG KNAPPER*/
 /*FÆLLES STYLING TIL DE 3 KLIKBARE OMRRÅDER*/
 #reje-knap,
