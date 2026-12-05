@@ -57,28 +57,6 @@
     right: 22%;
 }
 
-/*ALLE 3 SPØRGSMÅLSTEGN HAR SAMME DESIGN*/
-.spørgsmålstegn {
-    display: flex;
-    justify-content: center;
-    align-items: center;
-
-    width: 55px;
-    height: 55px;
-    min-height: 55px;
-    min-width: 55px;
-    flex-shrink: 0;
-
-
-    color: white;
-    background-color: #a12f2f;
-    border: 4px solid white;
-    border-radius: 50%; /*GØR SPØRGSMÅLSTEGNET RUNDT*/
-
-    font-size: 30px;
-    font-weight: bold;
-}
-
 /*FAKTABOKS VED GROTTEN*/
 #grotte-info-boks {
     left:35%;
