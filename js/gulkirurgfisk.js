@@ -76,8 +76,7 @@ kiste.addEventListener("mouseenter", svoemHenTilKiste);
 kiste.addEventListener("mouseleave", svoemHenTilKiste);
 
 // ---------- Infoboks ved klik på en fisk ----------
-const infoBoks = document.getElementById("info-gulkirurgfisk");
-const lukKnap = document.getElementById("luk-info");
+const infoBoks = document.getElementById("gulkirurgfisk-info-boks");
 const alleFisk = document.querySelectorAll(".gulfisk");
 
 function visInfo(event) {
@@ -92,8 +91,6 @@ function skjulInfo() {
 alleFisk.forEach((enFisk) => {
   enFisk.addEventListener("click", visInfo);
 });
-
-lukKnap.addEventListener("click", skjulInfo);
 
 // Escape lukker den også
 document.addEventListener("keydown", (event) => {

@@ -8,7 +8,6 @@
 #fisk-navn {
   margin-top: -16px;
   margin-bottom: 16px;
-  color: #ffff
 }
 
 #skattekiste {
@@ -50,7 +49,7 @@
 }
 
 /* Infoboksen er skjult til at starte med */
-#info-gulkirurgfisk {
+#gulkirurgfisk-info-boks {
   opacity: 0;
   visibility: hidden;
   transform: scale(0.9);
@@ -58,7 +57,7 @@
 }
 
 /* Når klassen "synlig" er på, popper den frem */
-#info-gulkirurgfisk.synlig {
+#gulkirurgfisk-info-boks.synlig {
   opacity: 1;
   visibility: visible;
   transform: scale(1);
