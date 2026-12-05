@@ -3,24 +3,24 @@
 
 //REJER
 const rejeKnap = document.querySelector("#reje-knap");
-const rejeInfo = document.querySelector("#reje-info");
+const rejeInfo = document.querySelector("#reje-info-boks");
 const lukInfo = document.querySelector("#luk-info");
 
 //GROTTEN
 //GROTTENS INTERAKTIVE ELEMENTER
 const grotteKnap = document.querySelector("#grotte-knap");
-const grotteInfo = document.querySelector("#grotte-info");
+const grotteInfo = document.querySelector("#grotte-info-boks");
 const lukGrotte = document.querySelector("#luk-grotte");
 
 //SHELDON
 //HER HAR JEG HENTET SHELDON FRA HTML'EN, SÅ JEG KAN LAVE EN EVENTLISTENER PÅ HAM
 const getSheldon = document.getElementById("sheldon");
-const sheldonInfo = document.getElementById("sheldon-info");
+const sheldonInfo = document.getElementById("sheldon-info-boks");
 const lukSheldon = document.getElementById("luk-sheldon");
 
 //DEN GULE SØHEST 
 const gulSoehestKnap = document.querySelector("#gul-soehest-knap");
-const gulSoehestInfo = document.querySelector("#gul-soehest-info");
+const gulSoehestInfo = document.querySelector("#gul-soehest-info-boks");
 const lukGulSoehest = document.querySelector("#luk-gul-soehest");
 
 

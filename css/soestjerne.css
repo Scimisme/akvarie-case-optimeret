@@ -17,16 +17,10 @@
 }
 
 /*info boks ved klik på musling*/ 
-.info-om-soestjerner{
+#soestjerne-info-boks{
     position: absolute;
     top: 50%; 
     left: 50%;
-    width: 300px;
-    padding: 20px; 
-    background: white;
-    border-radius: 20px;
-    z-index: 20; 
-    font-family: arial, sans-serif;
 }
 
 /*søstjerne der bevæger sig*/ 

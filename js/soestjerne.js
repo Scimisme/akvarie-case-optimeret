@@ -1,8 +1,8 @@
 "use strict"
 
 //info ved blå musling 
-const muslingForInfo = document.getElementById('info-ved-musling');
-const muslingInfo = document.getElementById('info-ved-musling');
+const muslingForInfo = document.getElementById('soestjerne-info-boks');
+const muslingInfo = document.getElementById('soestjerne-info-boks');
 
 let infoShowTimer;
 let infoHideTimer; 

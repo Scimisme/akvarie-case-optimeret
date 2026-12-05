@@ -6,8 +6,8 @@ const solKnap = document.getElementById("solKnap");
 const maaneKnap = document.getElementById("maaneKnap");
 const billede = document.getElementById("guld-baggrund");
 const natKnap = document.getElementById("nat-knap");
-const natInfo = document.getElementById("nat-info");
-const lukNatInfo = document.getElementById("luk-nat-info");
+const natInfo = document.getElementById("nat-info-boks");
+const lukNatInfo = document.getElementById("luk-nat-info-boks");
 
 // Min funktion til at skifte til dag - hvor min faktaboks er skjult
 function visDag() {

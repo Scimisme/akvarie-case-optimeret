@@ -73,23 +73,15 @@
     font-weight: bold;
 }
 
-/* FAKTABOKS */
-.info-boks {
+#nat-info-boks { 
     position: absolute;
     left: 50%;
     bottom: 20%;
-    width: 320px;
-    max-width: 90%;
-    padding: 20px;
-    background-color: white;
-    border-radius: 20px;
-    z-index: 20;
-    font-family: "Barlow", sans-serif;
-}
+} 
 
 /* SKJULER ELEMENTER MED HIDDEN */
 #nat-knap[hidden],
-#nat-info[hidden] {
+#nat-info-boks[hidden] {
     display: none;
 }
 
