@@ -42,19 +42,6 @@
     left: -120px;
 }
 
-/* SPØRGSMÅLSTEGN OM NATTEN */
-#nat-knap {
-    position: absolute;
-    right: 22%;
-    top: 50%;
-
-    border: none;
-    z-index: 10;
-    cursor: pointer;
-    background: transparent;
-    padding: 0;
-}
-
 #nat-info-boks { 
     position: absolute;
     left: 50%;
@@ -62,13 +49,13 @@
 } 
 
 /* SKJULER ELEMENTER MED HIDDEN */
-#nat-knap[hidden],
+#nat-info-knap[hidden],
 #nat-info-boks[hidden] {
     display: none;
 }
 
 /* denne styling placerer spørgsmålstegnet om natten */
-#nat-knap {
+#nat-info-knap {
     position: absolute;
     top: 50%;
     right: 50%;
