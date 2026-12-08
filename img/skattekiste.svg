@@ -1,0 +1,1054 @@
+<svg width="633" height="519" viewBox="0 0 633 519" fill="none" xmlns="http://www.w3.org/2000/svg">
+<style>
+svg { overflow: visible; }
+@keyframes kf_Union_transform_0 {
+  0% {
+    animation-timing-function: cubic-bezier(0.5, 0, 0.5, 1);
+    transform: translateX(60.79px) translateY(78.156px) translate(124.903px, 110.194px) scaleX(0.9) scaleY(0.9) translate(-124.903px, -110.194px);
+  }
+  10% {
+    animation-timing-function: cubic-bezier(0.5, 0, 0.5, 1);
+    transform: translateX(60.79px) translateY(78.156px) translate(124.903px, 110.194px) scaleX(0.8) scaleY(0.8) translate(-124.903px, -110.194px);
+  }
+  20% {
+    animation-timing-function: cubic-bezier(0.5, 0, 0.5, 1);
+    transform: translateX(60.79px) translateY(78.156px) translate(124.903px, 110.194px) scaleX(0.9) scaleY(0.9) translate(-124.903px, -110.194px);
+  }
+  30% {
+    animation-timing-function: cubic-bezier(0.5, 0, 0.5, 1);
+    transform: translateX(60.79px) translateY(78.156px) translate(124.903px, 110.194px) scaleX(0.8) scaleY(0.8) translate(-124.903px, -110.194px);
+  }
+  40% {
+    animation-timing-function: cubic-bezier(0.5, 0, 0.5, 1);
+    transform: translateX(60.79px) translateY(78.156px) translate(124.903px, 110.194px) scaleX(0.9) scaleY(0.9) translate(-124.903px, -110.194px);
+  }
+  50% {
+    animation-timing-function: cubic-bezier(0.5, 0, 0.5, 1);
+    transform: translateX(60.79px) translateY(78.156px) translate(124.903px, 110.194px) scaleX(0.8) scaleY(0.8) translate(-124.903px, -110.194px);
+  }
+  60% {
+    animation-timing-function: cubic-bezier(0.5, 0, 0.5, 1);
+    transform: translateX(60.79px) translateY(78.156px) translate(124.903px, 110.194px) scaleX(0.9) scaleY(0.9) translate(-124.903px, -110.194px);
+  }
+  70% {
+    animation-timing-function: cubic-bezier(0.5, 0, 0.5, 1);
+    transform: translateX(60.79px) translateY(78.156px) translate(124.903px, 110.194px) scaleX(0.8) scaleY(0.8) translate(-124.903px, -110.194px);
+  }
+  80% {
+    animation-timing-function: cubic-bezier(0.5, 0, 0.5, 1);
+    transform: translateX(60.79px) translateY(78.156px) translate(124.903px, 110.194px) scaleX(0.9) scaleY(0.9) translate(-124.903px, -110.194px);
+  }
+  90% {
+    animation-timing-function: cubic-bezier(0.5, 0, 0.5, 1);
+    transform: translateX(60.79px) translateY(78.156px) translate(124.903px, 110.194px) scaleX(0.8) scaleY(0.8) translate(-124.903px, -110.194px);
+  }
+  100% {
+    transform: translateX(60.79px) translateY(78.156px) translate(124.903px, 110.194px) scaleX(0.9) scaleY(0.9) translate(-124.903px, -110.194px);
+  }
+}
+#Union {
+  transform-origin: 0 0;
+  animation: kf_Union_transform_0 6s linear infinite;
+}
+@keyframes kf_Ellipse_5116_fill_0 {
+  0% {
+    fill: #FBD474;
+  }
+  15.858% {
+    animation-timing-function: ease-in-out;
+    fill: #FBD474;
+  }
+  21.455% {
+    animation-timing-function: ease-in-out;
+    fill: #FFF5BA;
+  }
+  30.783% {
+    fill: #FBD474;
+  }
+  56.28% {
+    animation-timing-function: ease-in-out;
+    fill: #FBD474;
+  }
+  61.877% {
+    animation-timing-function: ease-in-out;
+    fill: #FFF5BA;
+  }
+  72.76% {
+    fill: #FBD474;
+  }
+  100% {
+    fill: #FBD474;
+  }
+}
+#Ellipse_5116 {
+  animation: kf_Ellipse_5116_fill_0 6s linear infinite;
+}
+@keyframes kf_Ellipse_5117_fill_0 {
+  0% {
+    fill: #FACF64;
+  }
+  16.635% {
+    animation-timing-function: ease-in-out;
+    fill: #FACF64;
+  }
+  22.232% {
+    animation-timing-function: ease-in-out;
+    fill: #FFF5BA;
+  }
+  31.56% {
+    fill: #FACF64;
+  }
+  57.058% {
+    animation-timing-function: ease-in-out;
+    fill: #FACF64;
+  }
+  62.655% {
+    animation-timing-function: ease-in-out;
+    fill: #FFF5BA;
+  }
+  73.537% {
+    fill: #FACF64;
+  }
+  100% {
+    fill: #FACF64;
+  }
+}
+#Ellipse_5117 {
+  animation: kf_Ellipse_5117_fill_0 6s linear infinite;
+}
+@keyframes kf_Ellipse_5118_fill_0 {
+  0% {
+    fill: #FACF64;
+  }
+  17.413% {
+    animation-timing-function: ease-in-out;
+    fill: #FACF64;
+  }
+  23.01% {
+    animation-timing-function: ease-in-out;
+    fill: #FFF5BA;
+  }
+  32.338% {
+    fill: #FACF64;
+  }
+  57.835% {
+    animation-timing-function: ease-in-out;
+    fill: #FACF64;
+  }
+  63.432% {
+    animation-timing-function: ease-in-out;
+    fill: #FFF5BA;
+  }
+  74.315% {
+    fill: #FACF64;
+  }
+  100% {
+    fill: #FACF64;
+  }
+}
+#Ellipse_5118 {
+  animation: kf_Ellipse_5118_fill_0 6s linear infinite;
+}
+@keyframes kf_Ellipse_5119_fill_0 {
+  0% {
+    fill: #FACF64;
+  }
+  23.577% {
+    animation-timing-function: ease-in-out;
+    fill: #FACF64;
+  }
+  28.839% {
+    animation-timing-function: ease-in-out;
+    fill: #FFF5BA;
+  }
+  37.609% {
+    fill: #FACF64;
+  }
+  61.58% {
+    animation-timing-function: ease-in-out;
+    fill: #FACF64;
+  }
+  66.842% {
+    animation-timing-function: ease-in-out;
+    fill: #FFF5BA;
+  }
+  77.074% {
+    fill: #FACF64;
+  }
+  100% {
+    fill: #FACF64;
+  }
+}
+#Ellipse_5119 {
+  animation: kf_Ellipse_5119_fill_0 6s linear infinite;
+}
+@keyframes kf_Ellipse_5116_2_fill_0 {
+  0% {
+    fill: #FBD474;
+  }
+  25.769% {
+    animation-timing-function: ease-in-out;
+    fill: #FBD474;
+  }
+  31.031% {
+    animation-timing-function: ease-in-out;
+    fill: #FFF5BA;
+  }
+  39.801% {
+    fill: #FBD474;
+  }
+  63.773% {
+    animation-timing-function: ease-in-out;
+    fill: #FBD474;
+  }
+  69.035% {
+    animation-timing-function: ease-in-out;
+    fill: #FFF5BA;
+  }
+  79.266% {
+    fill: #FBD474;
+  }
+  100% {
+    fill: #FBD474;
+  }
+}
+#Ellipse_5116_2 {
+  animation: kf_Ellipse_5116_2_fill_0 6s linear infinite;
+}
+@keyframes kf_Ellipse_5117_2_fill_0 {
+  0% {
+    fill: #FACF64;
+  }
+  26.5% {
+    animation-timing-function: ease-in-out;
+    fill: #FACF64;
+  }
+  31.762% {
+    animation-timing-function: ease-in-out;
+    fill: #FFF5BA;
+  }
+  40.532% {
+    fill: #FACF64;
+  }
+  64.504% {
+    animation-timing-function: ease-in-out;
+    fill: #FACF64;
+  }
+  69.766% {
+    animation-timing-function: ease-in-out;
+    fill: #FFF5BA;
+  }
+  79.997% {
+    fill: #FACF64;
+  }
+  100% {
+    fill: #FACF64;
+  }
+}
+#Ellipse_5117_2 {
+  animation: kf_Ellipse_5117_2_fill_0 6s linear infinite;
+}
+@keyframes kf_Ellipse_5118_2_fill_0 {
+  0% {
+    fill: #FACF64;
+  }
+  27.231% {
+    animation-timing-function: ease-in-out;
+    fill: #FACF64;
+  }
+  32.493% {
+    animation-timing-function: ease-in-out;
+    fill: #FFF5BA;
+  }
+  41.263% {
+    fill: #FACF64;
+  }
+  65.234% {
+    animation-timing-function: ease-in-out;
+    fill: #FACF64;
+  }
+  70.496% {
+    animation-timing-function: ease-in-out;
+    fill: #FFF5BA;
+  }
+  80.728% {
+    fill: #FACF64;
+  }
+  100% {
+    fill: #FACF64;
+  }
+}
+#Ellipse_5118_2 {
+  animation: kf_Ellipse_5118_2_fill_0 6s linear infinite;
+}
+@keyframes kf_Ellipse_5119_2_fill_0 {
+  0% {
+    fill: #FACF64;
+  }
+  33.95% {
+    animation-timing-function: ease-in-out;
+    fill: #FACF64;
+  }
+  38.819% {
+    animation-timing-function: ease-in-out;
+    fill: #FFF5BA;
+  }
+  46.935% {
+    fill: #FACF64;
+  }
+  69.117% {
+    animation-timing-function: ease-in-out;
+    fill: #FACF64;
+  }
+  73.987% {
+    animation-timing-function: ease-in-out;
+    fill: #FFF5BA;
+  }
+  83.455% {
+    fill: #FACF64;
+  }
+  100% {
+    fill: #FACF64;
+  }
+}
+#Ellipse_5119_2 {
+  animation: kf_Ellipse_5119_2_fill_0 6s linear infinite;
+}
+@keyframes kf_Ellipse_5116_3_fill_0 {
+  0% {
+    fill: #FBD474;
+  }
+  35.979% {
+    animation-timing-function: ease-in-out;
+    fill: #FBD474;
+  }
+  40.848% {
+    animation-timing-function: ease-in-out;
+    fill: #FFF5BA;
+  }
+  48.964% {
+    fill: #FBD474;
+  }
+  71.146% {
+    animation-timing-function: ease-in-out;
+    fill: #FBD474;
+  }
+  76.016% {
+    animation-timing-function: ease-in-out;
+    fill: #FFF5BA;
+  }
+  85.484% {
+    fill: #FBD474;
+  }
+  100% {
+    fill: #FBD474;
+  }
+}
+#Ellipse_5116_3 {
+  animation: kf_Ellipse_5116_3_fill_0 6s linear infinite;
+}
+@keyframes kf_Ellipse_5117_3_fill_0 {
+  0% {
+    fill: #FACF64;
+  }
+  36.732% {
+    animation-timing-function: ease-in-out;
+    fill: #FACF64;
+  }
+  41.611% {
+    animation-timing-function: ease-in-out;
+    fill: #FFF5BA;
+  }
+  49.744% {
+    fill: #FACF64;
+  }
+  71.973% {
+    animation-timing-function: ease-in-out;
+    fill: #FACF64;
+  }
+  76.852% {
+    animation-timing-function: ease-in-out;
+    fill: #FFF5BA;
+  }
+  86.34% {
+    fill: #FACF64;
+  }
+  100% {
+    fill: #FACF64;
+  }
+}
+#Ellipse_5117_3 {
+  animation: kf_Ellipse_5117_3_fill_0 6s linear infinite;
+}
+@keyframes kf_Ellipse_5118_3_fill_0 {
+  0% {
+    fill: #FACF64;
+  }
+  37.332% {
+    animation-timing-function: ease-in-out;
+    fill: #FACF64;
+  }
+  42.201% {
+    animation-timing-function: ease-in-out;
+    fill: #FFF5BA;
+  }
+  50.316% {
+    fill: #FACF64;
+  }
+  72.499% {
+    animation-timing-function: ease-in-out;
+    fill: #FACF64;
+  }
+  77.368% {
+    animation-timing-function: ease-in-out;
+    fill: #FFF5BA;
+  }
+  86.836% {
+    fill: #FACF64;
+  }
+  100% {
+    fill: #FACF64;
+  }
+}
+#Ellipse_5118_3 {
+  animation: kf_Ellipse_5118_3_fill_0 6s linear infinite;
+}
+@keyframes kf_Ellipse_5119_3_fill_0 {
+  0% {
+    fill: #FACF64;
+  }
+  38.087% {
+    animation-timing-function: ease-in-out;
+    fill: #FACF64;
+  }
+  42.967% {
+    animation-timing-function: ease-in-out;
+    fill: #FFF5BA;
+  }
+  51.099% {
+    fill: #FACF64;
+  }
+  73.328% {
+    animation-timing-function: ease-in-out;
+    fill: #FACF64;
+  }
+  78.208% {
+    animation-timing-function: ease-in-out;
+    fill: #FFF5BA;
+  }
+  87.695% {
+    fill: #FACF64;
+  }
+  100% {
+    fill: #FACF64;
+  }
+}
+#Ellipse_5119_3 {
+  animation: kf_Ellipse_5119_3_fill_0 6s linear infinite;
+}
+@keyframes kf_Ellipse_5116_4_fill_0 {
+  0% {
+    fill: #FBD474;
+  }
+  40.037% {
+    animation-timing-function: ease-in-out;
+    fill: #FBD474;
+  }
+  44.906% {
+    animation-timing-function: ease-in-out;
+    fill: #FFF5BA;
+  }
+  53.022% {
+    fill: #FBD474;
+  }
+  75.204% {
+    animation-timing-function: ease-in-out;
+    fill: #FBD474;
+  }
+  80.073% {
+    animation-timing-function: ease-in-out;
+    fill: #FFF5BA;
+  }
+  89.542% {
+    fill: #FBD474;
+  }
+  100% {
+    fill: #FBD474;
+  }
+}
+#Ellipse_5116_4 {
+  animation: kf_Ellipse_5116_4_fill_0 6s linear infinite;
+}
+@keyframes kf_Ellipse_5117_4_fill_0 {
+  0% {
+    fill: #FACF64;
+  }
+  40.713% {
+    animation-timing-function: ease-in-out;
+    fill: #FACF64;
+  }
+  45.582% {
+    animation-timing-function: ease-in-out;
+    fill: #FFF5BA;
+  }
+  53.698% {
+    fill: #FACF64;
+  }
+  75.88% {
+    animation-timing-function: ease-in-out;
+    fill: #FACF64;
+  }
+  80.75% {
+    animation-timing-function: ease-in-out;
+    fill: #FFF5BA;
+  }
+  90.218% {
+    fill: #FACF64;
+  }
+  100% {
+    fill: #FACF64;
+  }
+}
+#Ellipse_5117_4 {
+  animation: kf_Ellipse_5117_4_fill_0 6s linear infinite;
+}
+@keyframes kf_Ellipse_5118_4_fill_0 {
+  0% {
+    fill: #FACF64;
+  }
+  41.389% {
+    animation-timing-function: ease-in-out;
+    fill: #FACF64;
+  }
+  46.259% {
+    animation-timing-function: ease-in-out;
+    fill: #FFF5BA;
+  }
+  54.374% {
+    fill: #FACF64;
+  }
+  76.557% {
+    animation-timing-function: ease-in-out;
+    fill: #FACF64;
+  }
+  81.426% {
+    animation-timing-function: ease-in-out;
+    fill: #FFF5BA;
+  }
+  90.894% {
+    fill: #FACF64;
+  }
+  100% {
+    fill: #FACF64;
+  }
+}
+#Ellipse_5118_4 {
+  animation: kf_Ellipse_5118_4_fill_0 6s linear infinite;
+}
+@keyframes kf_Ellipse_5119_4_fill_0 {
+  0% {
+    fill: #FACF64;
+  }
+  42.153% {
+    animation-timing-function: ease-in-out;
+    fill: #FACF64;
+  }
+  47.033% {
+    animation-timing-function: ease-in-out;
+    fill: #FFF5BA;
+  }
+  55.165% {
+    fill: #FACF64;
+  }
+  77.394% {
+    animation-timing-function: ease-in-out;
+    fill: #FACF64;
+  }
+  82.274% {
+    animation-timing-function: ease-in-out;
+    fill: #FFF5BA;
+  }
+  91.762% {
+    fill: #FACF64;
+  }
+  100% {
+    fill: #FACF64;
+  }
+}
+#Ellipse_5119_4 {
+  animation: kf_Ellipse_5119_4_fill_0 6s linear infinite;
+}
+@keyframes kf_Ellipse_5116_5_fill_0 {
+  0% {
+    fill: #FBD474;
+  }
+  44.095% {
+    animation-timing-function: ease-in-out;
+    fill: #FBD474;
+  }
+  48.964% {
+    animation-timing-function: ease-in-out;
+    fill: #FFF5BA;
+  }
+  57.079% {
+    fill: #FBD474;
+  }
+  79.262% {
+    animation-timing-function: ease-in-out;
+    fill: #FBD474;
+  }
+  84.131% {
+    animation-timing-function: ease-in-out;
+    fill: #FFF5BA;
+  }
+  93.599% {
+    fill: #FBD474;
+  }
+  100% {
+    fill: #FBD474;
+  }
+}
+#Ellipse_5116_5 {
+  animation: kf_Ellipse_5116_5_fill_0 6s linear infinite;
+}
+@keyframes kf_Ellipse_5117_5_fill_0 {
+  0% {
+    fill: #FACF64;
+  }
+  44.771% {
+    animation-timing-function: ease-in-out;
+    fill: #FACF64;
+  }
+  49.64% {
+    animation-timing-function: ease-in-out;
+    fill: #FFF5BA;
+  }
+  57.756% {
+    fill: #FACF64;
+  }
+  79.938% {
+    animation-timing-function: ease-in-out;
+    fill: #FACF64;
+  }
+  84.808% {
+    animation-timing-function: ease-in-out;
+    fill: #FFF5BA;
+  }
+  94.276% {
+    fill: #FACF64;
+  }
+  100% {
+    fill: #FACF64;
+  }
+}
+#Ellipse_5117_5 {
+  animation: kf_Ellipse_5117_5_fill_0 6s linear infinite;
+}
+@keyframes kf_Ellipse_5118_5_fill_0 {
+  0% {
+    fill: #FACF64;
+  }
+  45.542% {
+    animation-timing-function: ease-in-out;
+    fill: #FACF64;
+  }
+  50.421% {
+    animation-timing-function: ease-in-out;
+    fill: #FFF5BA;
+  }
+  58.554% {
+    fill: #FACF64;
+  }
+  80.783% {
+    animation-timing-function: ease-in-out;
+    fill: #FACF64;
+  }
+  85.662% {
+    animation-timing-function: ease-in-out;
+    fill: #FFF5BA;
+  }
+  95.15% {
+    fill: #FACF64;
+  }
+  100% {
+    fill: #FACF64;
+  }
+}
+#Ellipse_5118_5 {
+  animation: kf_Ellipse_5118_5_fill_0 6s linear infinite;
+}
+@keyframes kf_Ellipse_5119_5_fill_0 {
+  0% {
+    fill: #FACF64;
+  }
+  46.691% {
+    animation-timing-function: ease-in-out;
+    fill: #FACF64;
+  }
+  51.62% {
+    animation-timing-function: ease-in-out;
+    fill: #FFF5BA;
+  }
+  59.836% {
+    fill: #FACF64;
+  }
+  82.291% {
+    animation-timing-function: ease-in-out;
+    fill: #FACF64;
+  }
+  87.221% {
+    animation-timing-function: ease-in-out;
+    fill: #FFF5BA;
+  }
+  96.805% {
+    fill: #FACF64;
+  }
+  100% {
+    fill: #FACF64;
+  }
+}
+#Ellipse_5119_5 {
+  animation: kf_Ellipse_5119_5_fill_0 6s linear infinite;
+}
+@keyframes kf_Ellipse_5116_6_fill_0 {
+  0% {
+    fill: #FBD474;
+  }
+  48.253% {
+    animation-timing-function: ease-in-out;
+    fill: #FBD474;
+  }
+  53.132% {
+    animation-timing-function: ease-in-out;
+    fill: #FFF5BA;
+  }
+  61.265% {
+    fill: #FBD474;
+  }
+  83.494% {
+    animation-timing-function: ease-in-out;
+    fill: #FBD474;
+  }
+  88.373% {
+    animation-timing-function: ease-in-out;
+    fill: #FFF5BA;
+  }
+  97.861% {
+    fill: #FBD474;
+  }
+  100% {
+    fill: #FBD474;
+  }
+}
+#Ellipse_5116_6 {
+  animation: kf_Ellipse_5116_6_fill_0 6s linear infinite;
+}
+@keyframes kf_Ellipse_5117_6_fill_0 {
+  0% {
+    fill: #FACF64;
+  }
+  48.829% {
+    animation-timing-function: ease-in-out;
+    fill: #FACF64;
+  }
+  53.698% {
+    animation-timing-function: ease-in-out;
+    fill: #FFF5BA;
+  }
+  61.813% {
+    fill: #FACF64;
+  }
+  83.996% {
+    animation-timing-function: ease-in-out;
+    fill: #FACF64;
+  }
+  88.865% {
+    animation-timing-function: ease-in-out;
+    fill: #FFF5BA;
+  }
+  98.333% {
+    fill: #FACF64;
+  }
+  100% {
+    fill: #FACF64;
+  }
+}
+#Ellipse_5117_6 {
+  animation: kf_Ellipse_5117_6_fill_0 6s linear infinite;
+}
+@keyframes kf_Ellipse_5118_6_fill_0 {
+  0% {
+    fill: #FACF64;
+  }
+  49.505% {
+    animation-timing-function: ease-in-out;
+    fill: #FACF64;
+  }
+  54.374% {
+    animation-timing-function: ease-in-out;
+    fill: #FFF5BA;
+  }
+  62.49% {
+    fill: #FACF64;
+  }
+  84.672% {
+    animation-timing-function: ease-in-out;
+    fill: #FACF64;
+  }
+  89.542% {
+    animation-timing-function: ease-in-out;
+    fill: #FFF5BA;
+  }
+  99.805% {
+    fill: #FACF64;
+  }
+  100% {
+    fill: #FACF64;
+  }
+}
+#Ellipse_5118_6 {
+  animation: kf_Ellipse_5118_6_fill_0 6s linear infinite;
+}
+@keyframes kf_Ellipse_5119_6_fill_0 {
+  0% {
+    fill: #FACF64;
+  }
+  49.64% {
+    animation-timing-function: ease-in-out;
+    fill: #FACF64;
+  }
+  55.051% {
+    animation-timing-function: ease-in-out;
+    fill: #FFF5BA;
+  }
+  63.166% {
+    fill: #FACF64;
+  }
+  85.349% {
+    animation-timing-function: ease-in-out;
+    fill: #FACF64;
+  }
+  90.218% {
+    animation-timing-function: ease-in-out;
+    fill: #FFF5BA;
+  }
+  100% {
+    fill: #FACF64;
+  }
+}
+#Ellipse_5119_6 {
+  animation: kf_Ellipse_5119_6_fill_0 6s linear infinite;
+}
+@keyframes kf_Group_42_transform_0 {
+  0% {
+    transform: translateX(6.793px) translateY(0px) translateX(2.607px) translateY(-6.99px) rotate(0.006rad) scaleX(1) scaleY(1) skewX(0.000344rad);
+  }
+  50% {
+    transform: translateX(6.793px) translateY(0px) translateX(1.602px) translateY(-30.417px) rotate(0.006rad) scaleX(1) scaleY(1) skewX(0.000344rad);
+  }
+  100% {
+    transform: translateX(6.793px) translateY(0px) translateX(2.602px) translateY(-6.993px) rotate(0.006rad) scaleX(1) scaleY(1) skewX(0.000344rad);
+  }
+}
+#Group_42 {
+  transform-origin: 0 0;
+  animation: kf_Group_42_transform_0 6s linear infinite;
+}
+</style>
+<g id="Skattekiste_-_Glow">
+<g id="Union" filter="url(#filter0_f_2008_16652)" transform="translate(60.7896 78.1561)">
+<path d="M225.783 89.1717C238.934 89.1325 249.886 100.098 249.806 113.222L249.289 197.986L249.279 198.558C248.91 210.524 239.329 219.864 227.256 219.893L24.01 220.388C10.7704 220.419 -0.215015 209.305 0.00319586 196.099L1.40359 111.446C1.57827 100.894 8.89682 92.3381 18.802 90.2606C20.7609 89.7062 22.8384 89.4095 24.9973 89.411L123.81 89.4764L225.783 89.1717ZM30.6731 0.00961757C32.5884 -0.0322307 208.433 0.0800506 210.345 0.0145004C211.567 0.0960768 212.787 0.177731 213.775 0.475438C222.583 3.12881 230.134 10.6307 233.874 18.2772L235.132 20.7166C238.934 26.8676 241.906 38.6377 242.435 45.8631L2.23269 45.8221C2.1864 38.5969 4.22177 26.8301 7.53347 20.6834L8.59695 18.245C11.7282 10.6027 18.6826 3.10985 27.2796 0.466649C28.2438 0.170079 29.4574 0.089767 30.6731 0.00961757Z" id="Union_bg_0" fill="#FFB400">
+</path>
+</g>
+<g id="Skattekiste" filter="url(#filter1_d_2008_16652)" transform="translate(51 95.4171)">
+<g id="Group_40" transform="translate(0 67.6458)">
+<path id="Rectangle_1" transform="matrix(1 0.00066745 0.040214 0.999191 8.06406 0.295172)" d="M0 23C0 10.2975 10.2975 0 23 0H223.012C236.257 0 246.765 11.1582 245.97 24.3793L241.016 106.844C240.288 118.955 230.277 128.419 218.143 128.464L23.086 129.193C10.3499 129.241 0 118.93 0 106.193V23Z" fill="#6C4932"/>
+<rect id="Rectangle_2" transform="matrix(1 0.000667449 0.040214 0.999191 10.2512 2.41129)" width="242.676" height="40.6542" rx="19" fill="#99633B"/>
+<path id="Rectangle_3" transform="matrix(1 0.000667449 0.040214 0.999191 12.7293 44.1328)" d="M0 19C0 8.5066 8.50659 0 19 0H221.384C232.731 0 241.548 9.88046 240.262 21.154L239.975 23.6685C238.881 33.252 230.781 40.4954 221.135 40.5145L19.0375 40.9135C8.52947 40.9343 0 32.4216 0 21.9136V19Z" fill="#99633B"/>
+<rect id="Rectangle_4" transform="matrix(1 0.000667443 0.0402143 0.999191 13.4531 86.2498)" width="238.471" height="42.1158" rx="19" fill="#99633B"/>
+<path id="Rectangle_5" transform="matrix(0.999996 -0.00299042 0.0435503 0.999051 0 0.763238)" d="M29.4883 17H231.094C234.524 17 237.257 19.8715 237.087 23.2979L232.895 107.731C232.736 110.927 230.098 113.435 226.898 113.434L24.4189 113.32C20.9652 113.318 18.2265 110.408 18.4336 106.96L23.499 22.6406C23.6894 19.4725 26.3144 17.0001 29.4883 17Z" stroke="#F5B822" stroke-width="34" stroke-linejoin="round"/>
+<g id="Group_49" transform="translate(49.7367 2.92076)">
+<g id="Rectangle_10" transform="matrix(1 0 0.00972448 0.999953 -9.05638e-05 16.3379)" style="mix-blend-mode:color-burn">
+<rect width="21.6611" height="93.9042" id="Rectangle_10_bg_0" fill="#F1B931">
+</rect>
+</g>
+<rect id="Rectangle_9" transform="matrix(1 0 0.00964484 0.999954 1.28389 -0.000116342)" width="21.9207" height="121.279" fill="#F1B931"/>
+</g>
+<g id="Group_50" transform="translate(121.864 4.51695)">
+<g id="Rectangle_10_2" transform="matrix(1 0 0.0097245 0.999953 -0.000177935 16.3363)" style="mix-blend-mode:color-burn">
+<rect width="21.6611" height="93.9042" id="Rectangle_10_2_bg_0" fill="#F1B931">
+</rect>
+</g>
+<rect id="Rectangle_9_2" transform="matrix(1 0 0.00964488 0.999954 1.2799 -1.85563e-05)" width="21.9207" height="121.279" fill="#F1B931"/>
+</g>
+<g id="Group_51" transform="translate(191.403 8.77945)">
+<g id="Rectangle_10_3" transform="matrix(1 0 0.00972451 0.999953 -7.03623e-05 16.3263)" style="mix-blend-mode:color-burn">
+<rect width="21.6611" height="93.9042" id="Rectangle_10_3_bg_0" fill="#F1B931">
+</rect>
+</g>
+<rect id="Rectangle_9_3" transform="matrix(1 0 0.00964487 0.999954 1.2843 3.06179e-05)" width="21.9207" height="121.279" fill="#F1B931"/>
+</g>
+</g>
+<path id="Rectangle_17" transform="matrix(1 0 0 -1 13.668 67.9136)" d="M23.3667 0H218.303L240.069 30.3182H0L23.3667 0Z" fill="#99633B"/>
+<g id="Group_59" transform="translate(15.7359 19.0246)">
+<path id="Rectangle_5_2" transform="matrix(1 0 0.0296552 -0.99956 8.98799 43.4281)" d="M10.2572 0L203.453 1.8694L216.183 21.3404L0 21.2519L10.2572 0Z" fill="#73472A"/>
+<g id="Group_56" transform="translate(9.99002e-05 7.2646)">
+<g id="Group_50_2" transform="translate(9.99002e-05 0.567727)">
+<ellipse id="Ellipse_5116" transform="translate(0.382131 28.2003)" cx="15.5834" cy="12.2226" rx="15.5834" ry="12.2226" fill="#FBD474"/>
+<path id="Ellipse_5117" transform="translate(9.99002e-05 11.7507)" d="M15.583 2C23.5647 2 29.167 7.00213 29.167 12.2227C29.167 17.4432 23.5647 22.4453 15.583 22.4453C7.60156 22.4451 2.00002 17.4431 2 12.2227C2 7.00222 7.60155 2.00017 15.583 2Z" fill="#FACF64" stroke="#F2C148" stroke-width="4"/>
+<path id="Ellipse_5118" transform="translate(17.511 -2.2234e-05)" d="M15.583 1C23.8771 1 30.167 6.23721 30.167 12.2227C30.167 18.2081 23.8771 23.4453 15.583 23.4453C7.28914 23.4451 1.00002 18.208 1 12.2227C1 6.2373 7.28913 1.00017 15.583 1Z" fill="#FACF64" stroke="#F2C046" stroke-width="2"/>
+<path id="Ellipse_5119" transform="translate(21.406 13.632)" d="M15.583 2C23.5647 2 29.167 7.00213 29.167 12.2227C29.167 17.4432 23.5647 22.4453 15.583 22.4453C7.60156 22.4451 2.00002 17.4431 2 12.2227C2 7.00222 7.60155 2.00017 15.583 2Z" fill="#FACF64" stroke="#F2C147" stroke-width="4"/>
+</g>
+<g id="Group_52" transform="translate(67.0591 -0.00014435)">
+<ellipse id="Ellipse_5116_2" transform="translate(0.392981 28.2086)" cx="15.5834" cy="12.2226" rx="15.5834" ry="12.2226" fill="#FBD474"/>
+<path id="Ellipse_5117_2" transform="translate(1.18065e-05 11.7541)" d="M15.583 2C23.5647 2 29.167 7.00213 29.167 12.2227C29.167 17.4432 23.5647 22.4453 15.583 22.4453C7.60156 22.4451 2.00002 17.4431 2 12.2227C2 7.00222 7.60155 2.00017 15.583 2Z" fill="#FACF64" stroke="#F2C148" stroke-width="4"/>
+<path id="Ellipse_5118_2" transform="translate(17.5445 -2.228e-05)" d="M15.583 1C23.8771 1 30.167 6.23721 30.167 12.2227C30.167 18.2081 23.8771 23.4453 15.583 23.4453C7.28914 23.4451 1.00002 18.208 1 12.2227C1 6.2373 7.28913 1.00017 15.583 1Z" fill="#FACF64" stroke="#F2C046" stroke-width="2"/>
+<path id="Ellipse_5119_2" transform="translate(21.4387 13.6336)" d="M15.583 2C23.5647 2 29.167 7.00213 29.167 12.2227C29.167 17.4432 23.5647 22.4453 15.583 22.4453C7.60156 22.4451 2.00002 17.4431 2 12.2227C2 7.00222 7.60155 2.00017 15.583 2Z" fill="#FACF64" stroke="#F2C147" stroke-width="4"/>
+</g>
+<g id="Group_54" transform="translate(159.118 0.54136)">
+<ellipse id="Ellipse_5116_3" transform="translate(0.392896 28.2091)" cx="15.5834" cy="12.2226" rx="15.5834" ry="12.2226" fill="#FBD474"/>
+<path id="Ellipse_5117_3" transform="translate(-7.27222e-05 11.7541)" d="M15.583 2C23.5647 2 29.167 7.00213 29.167 12.2227C29.167 17.4432 23.5647 22.4453 15.583 22.4453C7.60156 22.4451 2.00002 17.4431 2 12.2227C2 7.00222 7.60155 2.00017 15.583 2Z" fill="#FACF64" stroke="#F2C148" stroke-width="4"/>
+<path id="Ellipse_5118_3" transform="translate(17.5081 -2.22361e-05)" d="M15.583 1C23.8771 1 30.167 6.23721 30.167 12.2227C30.167 18.2081 23.8771 23.4453 15.583 23.4453C7.28914 23.4451 1.00002 18.208 1 12.2227C1 6.2373 7.28913 1.00017 15.583 1Z" fill="#FACF64" stroke="#F2C046" stroke-width="2"/>
+<path id="Ellipse_5119_3" transform="translate(21.4277 13.6335)" d="M15.583 2C23.5647 2 29.167 7.00213 29.167 12.2227C29.167 17.4432 23.5647 22.4453 15.583 22.4453C7.60156 22.4451 2.00002 17.4431 2 12.2227C2 7.00222 7.60155 2.00017 15.583 2Z" fill="#FACF64" stroke="#F2C147" stroke-width="4"/>
+</g>
+<g id="Group_55" transform="translate(185.899 0.567629)">
+<ellipse id="Ellipse_5116_4" transform="translate(0.387919 28.1997)" cx="15.5834" cy="12.2226" rx="15.5834" ry="12.2226" fill="#FBD474"/>
+<path id="Ellipse_5117_4" transform="translate(2.8753e-05 11.7514)" d="M15.583 2C23.5647 2 29.167 7.00213 29.167 12.2227C29.167 17.4432 23.5647 22.4453 15.583 22.4453C7.60156 22.4451 2.00002 17.4431 2 12.2227C2 7.00222 7.60155 2.00017 15.583 2Z" fill="#FACF64" stroke="#F2C148" stroke-width="4"/>
+<path id="Ellipse_5118_4" transform="translate(17.5594 2.1801e-06)" d="M15.583 1C23.8771 1 30.167 6.23721 30.167 12.2227C30.167 18.2081 23.8771 23.4453 15.583 23.4453C7.28914 23.4451 1.00002 18.208 1 12.2227C1 6.2373 7.28913 1.00017 15.583 1Z" fill="#FACF64" stroke="#F2C046" stroke-width="2"/>
+<path id="Ellipse_5119_4" transform="translate(21.4313 13.6314)" d="M15.583 2C23.5647 2 29.167 7.00213 29.167 12.2227C29.167 17.4432 23.5647 22.4453 15.583 22.4453C7.60156 22.4451 2.00002 17.4431 2 12.2227C2 7.00222 7.60155 2.00017 15.583 2Z" fill="#FACF64" stroke="#F2C147" stroke-width="4"/>
+</g>
+<g id="Group_53" transform="translate(115.457 1.01753)">
+<ellipse id="Ellipse_5116_5" transform="translate(0.393183 28.1997)" cx="15.5834" cy="12.2226" rx="15.5834" ry="12.2226" fill="#FBD474"/>
+<path id="Ellipse_5117_5" transform="translate(0.000214021 11.7518)" d="M15.583 2C23.5647 2 29.167 7.00213 29.167 12.2227C29.167 17.4432 23.5647 22.4453 15.583 22.4453C7.60156 22.4451 2.00002 17.4431 2 12.2227C2 7.00222 7.60155 2.00017 15.583 2Z" fill="#FACF64" stroke="#F2C148" stroke-width="4"/>
+<path id="Ellipse_5118_5" transform="translate(17.5623 -4.66115e-05)" d="M15.583 1C23.8771 1 30.167 6.23721 30.167 12.2227C30.167 18.2081 23.8771 23.4453 15.583 23.4453C7.28914 23.4451 1.00002 18.208 1 12.2227C1 6.2373 7.28913 1.00017 15.583 1Z" fill="#FACF64" stroke="#F2C046" stroke-width="2"/>
+<path id="Ellipse_5119_5" transform="translate(21.4377 13.6325)" d="M15.583 2C23.5647 2 29.167 7.00213 29.167 12.2227C29.167 17.4432 23.5647 22.4453 15.583 22.4453C7.60156 22.4451 2.00002 17.4431 2 12.2227C2 7.00222 7.60155 2.00017 15.583 2Z" fill="#FACF64" stroke="#F2C147" stroke-width="4"/>
+</g>
+<g id="Group_51_2" transform="translate(31.4853 3.73462)">
+<ellipse id="Ellipse_5116_6" transform="translate(0.393269 28.2114)" cx="15.5834" cy="12.2226" rx="15.5834" ry="12.2226" fill="#FBD474"/>
+<path id="Ellipse_5117_6" transform="translate(-9.09226e-05 11.7516)" d="M15.583 2C23.5647 2 29.167 7.00213 29.167 12.2227C29.167 17.4432 23.5647 22.4453 15.583 22.4453C7.60156 22.4451 2.00002 17.4431 2 12.2227C2 7.00222 7.60155 2.00017 15.583 2Z" fill="#FACF64" stroke="#F2C148" stroke-width="4"/>
+<path id="Ellipse_5118_6" transform="translate(17.5679 0.000100093)" d="M15.583 1C23.8771 1 30.167 6.23721 30.167 12.2227C30.167 18.2081 23.8771 23.4453 15.583 23.4453C7.28914 23.4451 1.00002 18.208 1 12.2227C1 6.2373 7.28913 1.00017 15.583 1Z" fill="#FACF64" stroke="#F2C046" stroke-width="2"/>
+<path id="Ellipse_5119_6" transform="translate(21.4386 13.6328)" d="M15.583 2C23.5647 2 29.167 7.00213 29.167 12.2227C29.167 17.4432 23.5647 22.4453 15.583 22.4453C7.60156 22.4451 2.00002 17.4431 2 12.2227C2 7.00222 7.60155 2.00017 15.583 2Z" fill="#FACF64" stroke="#F2C147" stroke-width="4"/>
+</g>
+</g>
+<g id="Group_57" transform="translate(43.2064 24.6569)">
+<path id="Vector" transform="matrix(0.458368 -0.888762 0.777084 0.629397 -0.000186907 19.5325)" d="M3.58169 0.158464C8.05545 -0.896916 10.4722 3.54786 11.3928 6.72079C10.4892 8.38642 9.86643 9.48308 8.77213 11.0466C6.78176 11.1683 3.92672 11.3921 2.06761 10.7902C-1.80339 6.4693 0.375935 3.76132 3.58169 0.158464Z" fill="#EA4141"/>
+<path id="Vector_2" transform="matrix(0.978789 -0.204869 0.128355 0.991728 11.6057 11.5819)" d="M6.33116 0.381874C14.2392 -2.16143 18.5111 8.54978 20.1384 16.196C18.5412 20.21 17.4403 22.8527 15.506 26.6206C11.9878 26.9138 6.94105 27.4531 3.65481 26.0027C-3.18775 15.59 0.66452 9.06418 6.33116 0.381874Z" fill="#4149EA"/>
+<path id="Vector_3" transform="matrix(0.978789 -0.204869 0.128355 0.991728 26.6444 1.8846)" d="M2.89214 0.174444C6.50461 -0.987363 8.45606 3.90563 9.19942 7.39853C8.46982 9.23213 7.96694 10.4394 7.08331 12.1606C5.47613 12.2945 3.17075 12.5409 1.66955 11.8783C-1.4562 7.12168 0.30356 4.14062 2.89214 0.174444Z" fill="#EA4141"/>
+</g>
+<g id="Group_58" transform="translate(157.589 -4.72838e-05)">
+<path id="Vector_4" transform="matrix(0.458368 -0.888762 0.777084 0.629397 -7.29403e-05 12.0784)" d="M3.58169 0.158464C8.05545 -0.896916 10.4722 3.54786 11.3928 6.72079C10.4892 8.38642 9.86643 9.48308 8.77213 11.0466C6.78176 11.1683 3.92672 11.3921 2.06761 10.7902C-1.80339 6.4693 0.375935 3.76132 3.58169 0.158464Z" fill="#EA4141"/>
+<path id="Vector_5" transform="matrix(0.97879 -0.204869 0.128355 0.991728 11.605 4.12554)" d="M6.33116 0.381874C14.2392 -2.16143 18.5111 8.54978 20.1384 16.196C18.5412 20.21 17.4403 22.8527 15.506 26.6206C11.9878 26.9138 6.94105 27.4531 3.65481 26.0027C-3.18775 15.59 0.66452 9.06418 6.33116 0.381874Z" fill="#4149EA"/>
+</g>
+<g id="Halsk__de" transform="translate(96.7716 17.2071)">
+<ellipse id="Ellipse_5120" transform="translate(0.0001137 15.9868)" cx="4.58217" cy="4.701" rx="4.58217" ry="4.701" fill="white"/>
+<ellipse id="Ellipse_5121" transform="translate(5.94113 13.6333)" cx="4.58217" cy="4.701" rx="4.58217" ry="4.701" fill="white"/>
+<ellipse id="Ellipse_5122" transform="translate(13.3056 15.5143)" cx="4.58217" cy="4.701" rx="4.58217" ry="4.701" fill="white"/>
+<ellipse id="Ellipse_5123" transform="translate(19.2482 15.0468)" cx="4.58217" cy="4.701" rx="4.58217" ry="4.701" fill="white"/>
+<ellipse id="Ellipse_5124" transform="translate(25.6743 11.7518)" cx="4.58217" cy="4.701" rx="4.58217" ry="4.701" fill="white"/>
+<ellipse id="Ellipse_5125" transform="translate(28.4072 6.58863)" cx="4.58217" cy="4.701" rx="4.58217" ry="4.701" fill="white"/>
+<ellipse id="Ellipse_5126" transform="translate(34.3501 3.76197)" cx="4.58217" cy="4.701" rx="4.58217" ry="4.701" fill="white"/>
+<ellipse id="Ellipse_5127" transform="translate(40.3271 3.29429)" cx="4.58217" cy="4.701" rx="4.58217" ry="4.701" fill="white"/>
+<ellipse id="Ellipse_5128" transform="translate(47.656 5.64331)" cx="4.58217" cy="4.701" rx="4.58217" ry="4.701" fill="white"/>
+<ellipse id="Ellipse_5129" transform="translate(51.3075 10.3483)" cx="4.58217" cy="4.701" rx="4.58217" ry="4.701" fill="white"/>
+<ellipse id="Ellipse_5130" transform="translate(51.3072 17.3948)" cx="4.58217" cy="4.701" rx="4.58217" ry="4.701" fill="white"/>
+<ellipse id="Ellipse_5131" transform="translate(54.979 23.0373)" cx="4.58217" cy="4.701" rx="4.58217" ry="4.701" fill="white"/>
+<ellipse id="Ellipse_5132" transform="translate(60.4673 26.332)" cx="4.58217" cy="4.701" rx="4.58217" ry="4.701" fill="white"/>
+<ellipse id="Ellipse_5133" transform="translate(66.904 29.1461)" cx="4.58217" cy="4.701" rx="4.58217" ry="4.701" fill="white"/>
+<ellipse id="Ellipse_5134" transform="translate(74.22 27.7404)" cx="4.58217" cy="4.701" rx="4.58217" ry="4.701" fill="white"/>
+<ellipse id="Ellipse_5135" transform="translate(78.3529 21.1565)" cx="4.58217" cy="4.701" rx="4.58217" ry="4.701" fill="white"/>
+<ellipse id="Ellipse_5136" transform="translate(79.2802 14.5792)" cx="4.58217" cy="4.701" rx="4.58217" ry="4.701" fill="white"/>
+<ellipse id="Ellipse_5137" transform="translate(76.5138 7.52359)" cx="4.58217" cy="4.701" rx="4.58217" ry="4.701" fill="white"/>
+<ellipse id="Ellipse_5138" transform="translate(71.4837 2.35308)" cx="4.58217" cy="4.701" rx="4.58217" ry="4.701" fill="white"/>
+<ellipse id="Ellipse_5139" transform="translate(65.0505 0.473587)" cx="4.58217" cy="4.701" rx="4.58217" ry="4.701" fill="white"/>
+<ellipse id="Ellipse_5140" transform="translate(59.5661 -4.5887e-05)" cx="4.58217" cy="4.701" rx="4.58217" ry="4.701" fill="white"/>
+<ellipse id="Ellipse_5141" transform="translate(52.6865 1.88111)" cx="4.58217" cy="4.701" rx="4.58217" ry="4.701" fill="white"/>
+</g>
+</g>
+<g id="Group_42" filter="url(#filter2_d_2008_16652)" transform="matrix(0.999985 0.00555285 -0.0052091 0.999986 6.79297 0)">
+<path id="Rectangle_7" transform="matrix(1 3.92395e-08 0.039182 0.999232 -0.000104665 16.5523)" d="M29.9128 0.990388C31.8241 0.938024 207.163 0.0759931 209.072 0C210.288 0.0746247 211.501 0.149099 212.476 0.440675C221.169 3.03916 228.445 10.4821 231.915 18.0903L233.086 20.5171C236.668 26.6328 239.234 38.3594 239.516 45.5654L0 46.8557C0.198692 39.6473 2.62774 27.8959 6.13849 21.745L7.28136 19.3066C10.6627 11.6644 17.8511 4.14958 26.5134 1.46489C27.485 1.16363 28.6977 1.0771 29.9128 0.990388Z" fill="#9A643B"/>
+<path id="Rectangle_8" transform="matrix(1 3.41173e-08 0.0392601 0.999229 6.43382 14.7225)" d="M29.3368 0.990398C31.2113 0.938034 203.174 0.0759939 205.046 0C206.238 0.0746255 207.429 0.149101 208.385 0.44068C216.911 3.03919 224.046 10.4822 227.449 18.0905L228.598 20.5173C232.111 26.6331 234.627 38.3598 234.904 45.5659L0 46.8562C0.194866 39.6477 2.57714 27.8962 6.02029 21.7452L7.14116 19.3068C10.4574 11.6645 17.5074 4.14962 26.0029 1.4649C26.9558 1.16364 28.1451 1.07711 29.3368 0.990398Z" stroke="#F6BC30" stroke-width="33" stroke-linejoin="round"/>
+<g id="Group_47" transform="translate(40.5971 5.84012e-05)">
+<g id="Group_43" transform="translate(-0.000220144 2.76852)">
+<g id="Vector_6" transform="matrix(-0.988339 0.152272 0.129064 0.991636 36.4984 0.698559)" style="mix-blend-mode:multiply">
+<path d="M5.84113e-06 3.99314C2.41575 0.700731 1.93886 0.454518 6.31929 0.13975C12.6811 -0.317969 16.7756 0.236147 22.02 3.50028C23.6822 6.56621 25.8121 9.36397 27.4359 12.5361C32.4474 22.3254 32.6597 31.9554 34.8392 42.1321C35.0731 48.3657 35.6831 52.7141 35.6561 59.3625C29.1905 59.8174 22.2314 59.9198 15.7127 60.1077C15.5404 56.5259 15.0613 41.4254 14.2953 38.6901C13.5427 28.9942 10.0532 12.1802 3.18109 4.35068C1.1321 4.36151 2.05384 4.12315 5.84113e-06 3.99314Z" id="Vector_6_bg_0" fill="#F5BB2F">
+</path>
+</g>
+<path id="Vector_7" transform="matrix(-0.98922 0.146437 0.123955 0.992288 36.8244 5.92428e-05)" d="M0 4.88904C2.31358 1.15506 4.93352 0.515476 9.1287 0.158492C15.2214 -0.360613 19.1428 0.267818 24.1655 3.96972C25.7574 7.44684 27.7972 10.6198 29.3523 14.2174C34.1519 25.3196 34.3552 36.2411 36.4425 47.7827C36.6665 54.8523 37.2508 59.7839 37.2249 67.3239C31.0327 67.8399 24.3679 67.9559 18.1249 68.1691C17.9599 64.1069 17.501 46.9812 16.7674 43.879C16.0467 32.8828 12.0552 13.9116 5.47376 5.032C3.51143 5.04427 1.96698 5.03648 0 4.88904Z" fill="#F5BB2F"/>
+</g>
+<g id="Group_46" transform="translate(127.267 -3.73528e-05)">
+<g id="Vector_8" transform="matrix(0.996093 -0.0883135 0.0770933 0.997024 0.0104085 5.55529)" style="mix-blend-mode:multiply">
+<path d="M5.79471e-06 3.74895C2.39655 0.657879 1.92345 0.426723 6.26907 0.131204C12.5803 -0.298524 16.6423 0.221706 21.845 3.28623C23.494 6.16466 25.607 8.79134 27.2179 11.7695C32.1895 20.9602 32.4002 30.0012 34.5623 39.5556C34.7943 45.408 35.3996 49.4905 35.3727 55.7323C28.9585 56.1594 22.0548 56.2555 15.5878 56.4319C15.4169 53.0692 14.9416 38.8921 14.1817 36.3241C13.4351 27.2211 9.97326 11.4353 3.15581 4.08462C1.12311 4.09479 2.03752 3.87101 5.79471e-06 3.74895Z" id="Vector_8_bg_0" fill="#F5BB2F">
+</path>
+</g>
+<path id="Vector_9" transform="matrix(0.997308 -0.0733276 0.0633948 0.997989 -3.43394e-05 2.72572)" d="M0 4.76349C2.31023 1.1254 4.92638 0.502239 9.11549 0.154422C15.1994 -0.351353 19.1151 0.260941 24.1305 3.86778C25.7201 7.25561 27.757 10.3471 29.3098 13.8523C34.1025 24.6694 34.3055 35.3105 36.3898 46.5557C36.6134 53.4437 37.1969 58.2487 37.171 65.5951C30.9878 66.0978 24.3327 66.2109 18.0986 66.4185C17.9339 62.4607 17.4757 45.7747 16.7432 42.7522C16.0234 32.0384 12.0378 13.5543 5.46584 4.90278C3.50635 4.91474 1.96413 4.90715 0 4.76349Z" fill="#F5BB2F"/>
+</g>
+<g id="Group_48" transform="translate(68.0431 4.08179)">
+<g id="Rectangle_10_4" transform="matrix(1 -1.89672e-08 0.0208636 0.999782 0.000113985 7.68771)" style="mix-blend-mode:color-burn">
+<rect width="22.1325" height="44.2406" id="Rectangle_10_4_bg_0" fill="#F1B931">
+</rect>
+</g>
+<rect id="Rectangle_9_4" transform="matrix(1 1.24574e-10 0.0207513 0.999785 1.2972 2.57867e-05)" width="22.3978" height="57.1372" fill="#F1B931"/>
+</g>
+<g id="Ellipse_5073" filter="url(#filter3_d_2008_16652)" transform="matrix(1 1.24574e-10 0.0386813 0.999252 64.6061 55.678)">
+<path d="M44.7093 14.1048C44.7093 14.1048 35.407 14.1048 22.4729 14.1048C9.53888 14.1048 0 14.1048 0 14.1048C0 12.3205 12.7233 7.84625 18.9246 4.48791C23.7983 1.84852 23.1826 0 23.1826 0C23.1826 0 22.5361 2.21703 26.0213 4.06049C32.6026 7.54163 44.7093 12.0214 44.7093 14.1048Z" id="Ellipse_5073_bg_0" fill="#DE9E00">
+</path>
+<path d="M22.8818 8.60449H22.79C22.8051 8.59522 22.8199 8.58546 22.835 8.57617C22.8507 8.58545 22.8661 8.59526 22.8818 8.60449Z" stroke="#856B26" stroke-width="11"/>
+</g>
+</g>
+</g>
+<g id="Group_41" transform="translate(110.804 71.7817)">
+<g id="Vector_10" filter="url(#filter4_d_2008_16652)" transform="matrix(1 0 0.0462099 0.998932 0.000141193 -1.29418e-05)">
+<path d="M24.1653 0.825374C25.6749 0.79578 45.5355 1.42675 45.5355 1.42675L43.9834 18.002C42.9955 27.9178 37.4298 28.9499 29.2616 32.6582C27.4542 33.4788 20.7208 36.7178 20.2715 37.7398C20.4311 37.8587 20.5684 37.9623 20.6799 38.0481C20.3081 38.031 20.1924 37.9198 20.2715 37.7398C17.9879 36.0392 11.1216 31.21 9.33653 30.3744C0.105939 26.0542 1.68348 26.7013 0 15.9714L1.49547 0C1.49547 0 19.7134 0.715127 24.1653 0.825374Z" id="Vector_10_bg_0" fill="#E4B132">
+</path>
+<path d="M10.8408 8.86523C15.9263 9.05684 21.6607 9.26642 23.9551 9.32324L24.1436 9.32715L24.332 9.32422C24.3555 9.32478 24.6436 9.32624 25.3389 9.34082C26.0033 9.35476 26.8848 9.37696 27.916 9.4043C29.9757 9.4589 32.5883 9.5344 35.1621 9.61133C35.5189 9.62199 35.8751 9.63291 36.2285 9.64355L35.5254 17.1592C35.3536 18.8839 35.0308 19.7233 34.8398 20.0986C34.6853 20.4022 34.5065 20.6311 34.1152 20.9336C33.6174 21.3186 32.8204 21.7859 31.3252 22.4717C30.5914 22.8082 29.7969 23.1504 28.8408 23.5615C27.9137 23.9603 26.8578 24.4142 25.748 24.918L25.7471 24.9189C24.757 25.3685 22.5961 26.3952 20.5234 27.4834C20.1565 27.2288 19.788 26.9722 19.4209 26.7207C17.4447 25.3669 14.6124 23.4584 12.9404 22.6758H12.9395C11.1114 21.8202 10.0109 21.294 9.28125 20.9082C9.27825 20.889 9.27551 20.8695 9.27246 20.8496C9.17255 20.1999 9.07565 19.453 8.93066 18.3682C8.82784 17.5988 8.70485 16.7222 8.55859 15.7373L9.20801 8.80273C9.74242 8.82302 10.2883 8.84442 10.8408 8.86523Z" stroke="#8D6E21" stroke-width="17"/>
+</g>
+<path id="Vector_11" transform="matrix(0.990551 -0.137145 0.151223 0.9885 18.1733 10.8054)" d="M3.96245 0C5.12262 0.110944 5.35591 0.112835 6.19234 1.0178C6.79636 1.66813 7.10948 2.54943 7.05555 3.44872C6.98511 4.7329 6.38182 5.50591 5.4944 6.31602C5.9326 8.27533 6.58818 11.1585 6.77289 13.0959L4.34065 13.1247C3.00384 13.1496 1.33483 13.1329 3.74244e-05 13.0732C0.0178298 12.0899 1.30201 7.76055 1.52469 6.25127C-1.02916 3.92505 0.478445 0.64067 3.96245 0Z" fill="#2A2A29"/>
+</g>
+</g>
+</g>
+<defs>
+<filter id="filter0_f_2008_16652" x="-100" y="-100" width="449.806" height="420.388" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feGaussianBlur stdDeviation="50" result="effect1_foregroundBlur_2008_16652"/>
+</filter>
+<filter id="filter1_d_2008_16652" x="-47.7646" y="-26.5943" width="387.876" height="319.127" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feOffset dx="14" dy="34"/>
+<feGaussianBlur stdDeviation="30"/>
+<feComposite in2="hardAlpha" operator="out"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.25 0"/>
+<feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_2008_16652"/>
+<feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_2008_16652" result="shape"/>
+</filter>
+<filter id="filter2_d_2008_16652" x="-12.5605" y="-2.05646" width="276.324" height="88.2182" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feOffset dy="4"/>
+<feGaussianBlur stdDeviation="2"/>
+<feComposite in2="hardAlpha" operator="out"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.25 0"/>
+<feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_2008_16652"/>
+<feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_2008_16652" result="shape"/>
+</filter>
+<filter id="filter3_d_2008_16652" x="-0.00852881" y="-0.138925" width="48.1947" height="14.4922" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feOffset dx="3"/>
+<feComposite in2="hardAlpha" operator="out"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0.658824 0 0 0 0 0.329412 0 0 0 0 0.2 0 0 0 1 0"/>
+<feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_2008_16652"/>
+<feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_2008_16652" result="shape"/>
+</filter>
+<filter id="filter4_d_2008_16652" x="-1.2052" y="0" width="48.8066" height="42.0524" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feOffset dx="2" dy="4"/>
+<feComposite in2="hardAlpha" operator="out"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0.627451 0 0 0 0 0.266667 0 0 0 0 0.12549 0 0 0 1 0"/>
+<feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_2008_16652"/>
+<feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_2008_16652" result="shape"/>
+</filter>
+</defs>
+</svg>

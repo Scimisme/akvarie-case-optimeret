@@ -39,7 +39,7 @@ header {
    inset: 0; 
    width: 100%;
    height: 100%;
-   background: url(../img/main_background_2.svg);
+   background: url(../img/baggrund_forside.svg);
    background-size: cover;
    background-position: center;
    background-repeat: no-repeat;
@@ -166,14 +166,25 @@ header {
 }
 
 /* SHELDONS UNIVERS */
-.grotte-link {
+#grotte-link {
    position: absolute;
-   right: 2%;
+   right: 0%;
    bottom: 2%;
-   width: 18%;
-   height: 16%;
+   width: 600px;      /* grottens størrelse – juster efter behov */
+   display: block;
    z-index: 10;
    cursor: pointer;
+}
+
+#grotte-knap {
+   width: 100%;       /* fylder linket ud */
+   height: auto;      /* beholder proportionerne */
+   display: block;
+   transition: transform 0.3s ease;
+}
+
+#grotte-knap.aktiv {
+   transform: scale(1.1);
 }
 
 /* Kirurgfisk univers*/
@@ -209,31 +220,23 @@ header {
 }
 
 /* søstjerne univers */
-.piratskib-link {
-   position:absolute;
-   right: 2%;
-   bottom: 2%;
-   width: 18%;
-   height: 16%; 
-   z-index: 10;
-   cursor: pointer; 
-}
-
 #piratskib-link {
-
    position: absolute;
-   bottom: 60%;        
+   bottom: 60%;
    left: 45%;
-   width: 250px;      
+   width: 450px;      /* skibets størrelse – juster efter behov */
    display: block;
    z-index: 10;
+   cursor: pointer;
+}
 
+#piratskib {
    width: 100%;       /* fylder linket ud */
-   height: auto;      /* beholder de rigtige proportioner */
+   height: auto;      /* beholder proportionerne */
    display: block;
    transition: transform 0.3s ease;
 }
-  
+
 #piratskib.aktiv {
    transform: scale(1.1);
 }
