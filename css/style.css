@@ -16,11 +16,6 @@
    width: 50px;
 }
 
-.logo-container {
-   margin-left: auto;
-   padding-right: 40px;
-}
-
 header {
    width: 100%;
    display: flex;
