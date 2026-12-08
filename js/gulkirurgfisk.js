@@ -19,8 +19,8 @@ const gulfisk = {
 const kiste = document.getElementById("skattekiste");
 
 
-const lukketKiste = "img/skattekiste-statisk.svg";
-const aabenKiste = "img/skattekiste-aaben.svg";
+const lukketKiste = "img/skattekiste_statisk.svg";
+const aabenKiste = "img/skattekiste_aaben.svg";
 
 let erKisteAaben = false;
 
