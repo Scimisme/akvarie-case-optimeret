@@ -1,23 +1,5 @@
 "use strict";
 
-const link = document.getElementById("skattekiste-link");
-const kiste = document.getElementById("skattekiste");
-
-function skiftKiste(event) {
-    if (event.type === "mouseenter") {
-        // Musen hover over: viser den animerede kiste
-        kiste.src = "img/skattekiste-animeret.svg";
-        kiste.classList.add("aktiv");
-    } else {
-        // Ellers vis den statiske kiste
-        kiste.src = "img/skattekiste-statisk.svg";
-        kiste.classList.remove("aktiv");
-    }
-}
-
-link.addEventListener("mouseenter", skiftKiste);
-link.addEventListener("mouseleave", skiftKiste);
-
 //variabler skal opdateres så de matcher med vores egen tabel
 const fish = [
     {
@@ -125,11 +107,6 @@ function hideTooltip() {
    getTooltip.classList.remove("is-visible");
 }
 
-//funktion til at afspille fiskens lyd
-function playSound(fish) {
-   const audio = new Audio(fish.sound);
-   audio.play();
-}
 
 //forEach loop, der går igennem alle fiskene i fish-arrayet
 fish.forEach(function(fish) {
@@ -141,66 +118,9 @@ fish.forEach(function(fish) {
     if (getFishElem) {
 
         // Vis information ved hover
-        getFishElem.addEventListener("mouseenter", function() {
-            showTooltip(fish);
-        });
-
-        // Afspil lyd ved klik
         getFishElem.addEventListener("click", function() {
-            playSound(fish);
+            showTooltip(fish);
         });
 
     }
 });
-
-//GULDFISK
-
-const guldfiskLink = document.getElementById("guldfisk-link");
-const sandslot = document.getElementById("sandslot");
-
-function skiftSlot(event) {
-    if (event.type === "mouseenter") {
-        sandslot.src = "img/sandslot.svg";
-        sandslot.classList.add("aktiv");
-    } else {
-        sandslot.src = "img/sandslotstatisk.svg";
-        sandslot.classList.remove("aktiv");
-    }
-}
-
-guldfiskLink.addEventListener("mouseenter", skiftSlot);
-guldfiskLink.addEventListener("mouseleave", skiftSlot);
-
-//Søanemone
-const anemoneLink = document.getElementById("sea-anemone-link");
-const anemone = document.getElementById("sea_anemone");
-
-function skiftAnemone(event) {
-    if (event.type === "mouseenter") {
-        // Musen hover over: viser den animerede anemone
-        anemone.src = "img/sea_anemone.svg";
-        anemone.classList.add("aktiv");
-    } else {
-        // Ellers vis den statiske anemone
-        anemone.src = "img/sea_anemone.svg";
-        anemone.classList.remove("aktiv");
-    }
-}
-
-anemoneLink.addEventListener("mouseenter", skiftAnemone);
-anemoneLink.addEventListener("mouseleave", skiftAnemone);
-
-//piratskib//
-
-const piratskibLink = document.getElementById("piratskib-link");
-const piratskib = document.getElementById("piratskib");
-
-function skiftSkib(event) {
-    if (event.type === "mouseenter") {
-        piratskib.src = "img/piratskib-animeret1.svg";
-        piratskib.classList.add("aktiv");
-    } else {
-        piratskib.src = "img/piratskib.svg";
-        piratskib.classList.remove("aktiv");
-    }
-}
