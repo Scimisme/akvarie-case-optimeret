@@ -183,10 +183,6 @@ header {
    transition: transform 0.3s ease;
 }
 
-#grotte-knap.aktiv {
-   transform: scale(1.1);
-}
-
 /* Kirurgfisk univers*/
 #skattekiste-link {
    position: absolute;
@@ -202,10 +198,6 @@ header {
    height: auto;      /* beholder de rigtige proportioner */
    display: block;
    transition: transform 0.3s ease;
-}
-
-#skattekiste.aktiv {
-   transform: scale(1.1);
 }
 
 /* Sø anemone univers */
@@ -237,10 +229,6 @@ header {
    transition: transform 0.3s ease;
 }
 
-#piratskib.aktiv {
-   transform: scale(1.1);
-}
-
 /*Guldfisk univers*/
 
 #guldfisk-link {
@@ -259,19 +247,11 @@ header {
    transition: transform 0.3s ease;
 }
 
-#sandslot.aktiv {
-   transform: scale(1.1);
-}
-
 #sea_anemone {
    width: 100%;       
    height: auto;      
    display: block;
    transition: transform 0.3s ease;
-}
-
-#sea_anemone.aktiv {
-   transform: scale(1.1);
 }
 
 /* Klovnfisk univers */
