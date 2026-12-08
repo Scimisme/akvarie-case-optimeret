@@ -25,7 +25,6 @@ const aabenKiste = "img/skattekiste-aaben.svg";
 let erKisteAaben = false;
 
 //funktionen der får kisten il at åbne sig. Henter svg som er kaldet ved aaben/lukket.
-//aktiveres ved mouseleave/mouseenter
 function skiftKiste(event) {
     erKisteAaben = !erKisteAaben;
     kiste.src = erKisteAaben ? aabenKiste : lukketKiste;
