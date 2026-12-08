@@ -28,8 +28,7 @@ function skiftKiste(event) {
 //Kisten skifter mellem åben og luk
 kiste.addEventListener("click", skiftKiste);
 
-
-
+const fiskeSamling = document.getElementById("fiskeSamling");
 
 function svoemHenTilKiste() {
   if (erKisteAaben) {
