@@ -63,3 +63,19 @@
   transform: scale(1);
   z-index: 30;
 }
+
+#kirurgfisk-knap {
+    right: 70%;
+    bottom: 5%;
+    width: 25%;
+    height: 20%;
+    display: flex;
+    justify-content: center; /*CENTRERER ? VANDRET*/
+    align-content: flex-end; /*PLACERER DET NEDERST*/
+    position: absolute;
+    border: none; /*FJERNER STANDARTKANTEN*/
+    z-index: 10;
+    cursor: pointer; /*VISER EN HÅND VED HOVER*/
+    background: transparent;
+    padding: 0;
+}

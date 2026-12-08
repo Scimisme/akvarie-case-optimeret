@@ -9,6 +9,7 @@
           <link rel="stylesheet" href="css/components/info-boks.css">
           <link rel="stylesheet" href="css/components/intro-tekst.css">
           <link rel="stylesheet" href="css/components/tilbage-knap.css">
+          <link rel="stylesheet" href="css/components/spoergsmaalstegn.css">
      </head>
 
      <body>
@@ -17,12 +18,9 @@
                <a href="index.html" class="tilbage-knap">← Tilbage til akvariet</a>
 
                <div id="gulkirurgfisk-info-boks" class="info-boks">
-                    <h1 id="fisk-navn"></h1>
-                    <p><strong>Føde:</strong> <span id="fisk-foede"></span></p>
-                    <p><strong>Levevis:</strong> <span id="fisk-levevis"></span></p>
-                    <p><strong>Levealder:</strong> <span id="fisk-levealder"></span></p>
-                    <p><strong>Størrelse:</strong> <span id="fisk-stoerrelse"></span></p>
-                    <p><strong>Humør:</strong> <span id="fisk-humoer"></span></p>
+                    <button id="luk-info-boks" aria-label="Luk">X</button>
+                    <h2>Vidste du det?</h2>
+                    <p>Den gule kirurgfisk støvsuger alger fra havets bund, så der altid er rent!</p>
                </div>
 
                <img src="img/kirurgfisk_background.svg" 
@@ -33,6 +31,10 @@
                <img src="img/skattekiste_statisk.svg" 
                     alt="Skattekiste" 
                     id="skattekiste">   
+
+               <button id="kirurgfisk-knap">
+                    <span class="spoergsmaalstegn">?</span>
+               </button>
 
                <div id="fiskeSamling">
                     <img src="img/yellow_fish.svg" alt="fisk1" class="gulfisk fisk1">

@@ -8,12 +8,6 @@ const gulfisk = {
   stoerrelse: "Han kan blive mellem 15-40 cm stor",
   humoer: "Bubbles er nysgerrig og lidt territorial overfor deres hjem",
 };
-    document.getElementById("fisk-navn").textContent = gulfisk.navn;
-    document.getElementById("fisk-foede").textContent = gulfisk.foede;
-    document.getElementById("fisk-levevis").textContent = gulfisk.levevis;
-    document.getElementById("fisk-levealder").textContent = gulfisk.levealder;
-    document.getElementById("fisk-stoerrelse").textContent = gulfisk.stoerrelse;
-    document.getElementById("fisk-humoer").textContent = gulfisk.humoer;
 
 
 const kiste = document.getElementById("skattekiste");
@@ -70,24 +64,17 @@ function svoemHenTilKiste() {
 
 // ---------- Infoboks ved klik på en fisk ----------
 const infoBoks = document.getElementById("gulkirurgfisk-info-boks");
-const alleFisk = document.querySelectorAll(".gulfisk");
+const infoKnap = document.getElementById("kirurgfisk-knap");
+const lukInfo = document.getElementById("luk-info-boks");
+
 
 function visInfo(event) {
   infoBoks.classList.add("synlig");
 }
 
-function skjulInfo() {
+function LukInfo(event) {
   infoBoks.classList.remove("synlig");
 }
 
-// Klik på en fisk viser boksen
-alleFisk.forEach((enFisk) => {
-  enFisk.addEventListener("click", visInfo);
-});
-
-// Escape lukker den også
-document.addEventListener("keydown", (event) => {
-  if (event.key === "Escape") {
-    skjulInfo();
-  }
-});
+lukInfo.addEventListener("click", LukInfo);
+infoKnap.addEventListener("click", visInfo);
