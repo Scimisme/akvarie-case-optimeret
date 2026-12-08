@@ -37,10 +37,45 @@
   z-index: 20;
 }
 
-.fisk1 { top: 10%; left: 5%; }
-.fisk2 { top: 30%; left: 80%; }
-.fisk3 { top: 60%; left: 10%; }
-.fisk4 { top: 80%; left: 90%; }
+.fisk1 { 
+  top: 10%; 
+  left: 5%; 
+}
+
+.fisk2 { 
+  top: 30%; 
+  left: 80%; 
+}
+
+.fisk3 { 
+  top: 60%; 
+  left: 10%; 
+}
+
+.fisk4 { 
+  top: 80%; 
+  left: 90%; 
+}
+
+#fiskeSamling.ved-kisten .fisk1 { 
+  translate: 600px 400px;    
+  scale: 1 1; 
+}
+
+#fiskeSamling.ved-kisten .fisk2 { 
+  translate: -150px 100px;  
+  scale: -1 1; 
+}
+
+#fiskeSamling.ved-kisten .fisk3 {
+  translate: 600px -100px;  
+  scale: 1 1; 
+}
+
+#fiskeSamling.ved-kisten .fisk4 { 
+  translate: -200px -150px; 
+  scale: -1 1; 
+}
 
 /* Fiskene kan klikkes */
 .gulfisk {
