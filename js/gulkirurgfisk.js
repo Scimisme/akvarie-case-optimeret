@@ -22,27 +22,24 @@ const kiste = document.getElementById("skattekiste");
 const lukketKiste = "img/skattekiste-statisk.svg";
 const aabenKiste = "img/skattekiste-aaben.svg";
 
+let erKisteAaben = false;
+
 //funktionen der får kisten il at åbne sig. Henter svg som er kaldet ved aaben/lukket.
 //aktiveres ved mouseleave/mouseenter
 function skiftKiste(event) {
-  if (event.type === "mouseenter") {
-    kiste.src = aabenKiste;
-    kiste.classList.add("aktiv");
-  } else {
-    kiste.src = lukketKiste;
-    kiste.classList.remove("aktiv");
-  }
-  //classList.add tilføjer klassen "aktiv" til elementet ved interaktionen,
-  //fordi CSS'en så kan ændre udseendet (størrelse og placering), uden at JS skal sætte stilen direkte.
+    erKisteAaben = !erKisteAaben;
+    kiste.src = erKisteAaben ? aabenKiste : lukketKiste;
+    kiste.classList.toggle("aktiv", erKisteAaben);
+    svoemHenTilKiste();
 }
 //Kisten skifter mellem åben og luk
-kiste.addEventListener("mouseenter", skiftKiste);
-kiste.addEventListener("mouseleave", skiftKiste);
+kiste.addEventListener("click", skiftKiste);
 
 
 
-function svoemHenTilKiste(event) {
-  if (event.type === "mouseenter") {
+
+function svoemHenTilKiste() {
+  if (erKisteAaben) {
     // Fiskene svømmer hen mod kisten
       document.querySelector(".fisk1").style.translate = "600px 400px";
       document.querySelector(".fisk1").style.scale = "1 1";
@@ -71,9 +68,6 @@ function svoemHenTilKiste(event) {
   }
 }
 
-
-kiste.addEventListener("mouseenter", svoemHenTilKiste);
-kiste.addEventListener("mouseleave", svoemHenTilKiste);
 
 // ---------- Infoboks ved klik på en fisk ----------
 const infoBoks = document.getElementById("gulkirurgfisk-info-boks");
