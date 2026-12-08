@@ -57,22 +57,22 @@
   left: 90%; 
 }
 
-#fiskeSamling.vedKisten .fisk1 { 
+#fiskeSamling.vedKiste .fisk1 { 
   translate: 600px 400px;    
   scale: 1 1; 
 }
 
-#fiskeSamling.vedKisten .fisk2 { 
+#fiskeSamling.vedKiste .fisk2 { 
   translate: -150px 100px;  
   scale: -1 1; 
 }
 
-#fiskeSamling.vedKisten .fisk3 {
+#fiskeSamling.vedKiste .fisk3 {
   translate: 600px -100px;  
   scale: 1 1; 
 }
 
-#fiskeSamling.vedKisten .fisk4 { 
+#fiskeSamling.vedKiste .fisk4 { 
   translate: -200px -150px; 
   scale: -1 1; 
 }
