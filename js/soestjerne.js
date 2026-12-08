@@ -26,10 +26,10 @@ muslingForInfo.addEventListener("click", () => {
   const soestjerne = document.getElementById("soestjerne");
 const stadier = 
     [
-    "img/Soestjerne1.svg", 
-    "img/Soestjerne2.svg", 
-    "img/Soestjerne3.svg", 
-    "img/Soestjerne4.svg" 
+    "Soestjerne1", 
+    "Soestjerne2", 
+    "Soestjerne3", 
+    "Soestjerne4" 
     ];
 
     stadier.forEach((sti) => {
