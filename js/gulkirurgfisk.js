@@ -1,17 +1,6 @@
 "use strict";
 
-const gulfisk = {
-  navn: "Bubbles",
-  foede: "Kirurgfisken, Bubbles spiser alger fra klipper og koraller",
-  levevis: "Han lever i Koralrev ved Det Indiske Ocean",
-  levealder: "Han bliver mellem 5-10 år",
-  stoerrelse: "Han kan blive mellem 15-40 cm stor",
-  humoer: "Bubbles er nysgerrig og lidt territorial overfor deres hjem",
-};
-
-
 const kiste = document.getElementById("skattekiste");
-
 
 const lukketKiste = "img/skattekiste_statisk.svg";
 const aabenKiste = "img/skattekiste_aaben.svg";
